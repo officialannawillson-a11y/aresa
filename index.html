@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>1 Click 2 Links</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  background:#000;
+  font-family:Arial, sans-serif;
+}
+
+#clickArea{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:22px;
+  cursor:pointer;
+  text-align:center;
+}
+
+#adWrap{
+  display:none;
+  height:100vh;
+}
+
+.ad{
+  height:50vh;
+}
+
+iframe{
+  width:100%;
+  height:100%;
+  border:0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- User click screen -->
+<div id="clickArea">
+  CLICK TO CONTINUE
+</div>
+
+<!-- Both links load together -->
+<div id="adWrap">
+
+  <!-- Link 1 -->
+  <div class="ad">
+    <iframe src="https://remorseoblivionnations.com/g469rsru?key=50de282b5b318c4028e111003ca706b6"></iframe>
+  </div>
+
+  <!-- Link 2 -->
+  <div class="ad">
+    <iframe src="https://remorseoblivionnations.com/p0qshcsg?key=d54365def39e9ad6779a5527ea7269e4"></iframe>
+  </div>
+
+</div>
+
+<script>
+  // One click opens both links together and both work properly
+  document.getElementById("clickArea").onclick = function(){
+    this.style.display = "none";
+    document.getElementById("adWrap").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
